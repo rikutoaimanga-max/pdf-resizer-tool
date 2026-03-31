@@ -1,0 +1,10 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PDFs and test files
+*.pdf
+output/
+
+# Logs
+*.log
